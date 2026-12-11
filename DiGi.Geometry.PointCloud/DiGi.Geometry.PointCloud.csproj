@@ -21,7 +21,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="System.Text.Json" Version="10.0.9" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<PackageReference Include="NetTopologySuite" Version="2.6.0" />
 		<!-- Span<T>, ArrayPool<T> and Vector<T> arrive transitively through System.Text.Json on netstandard2.0.
 		     They are pinned explicitly so a System.Text.Json version bump cannot silently drop the compile
